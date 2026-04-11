@@ -1,6 +1,4 @@
-// mixed_type_sparse.cpp
-// Qarışıq tipli seyrek matris — θ avtomatik məlumat ağırlığından hesablanır
-// Alqoritm müəllifi: istifadəçinin öz yanaşması
+
 
 #include <algorithm>
 #include <cassert>
